@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trumbullwaterdamagepros.com/sitemap.xml
